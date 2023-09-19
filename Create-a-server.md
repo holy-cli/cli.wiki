@@ -53,4 +53,4 @@ Creates a volume with the disk space for the server to use. The volume and data 
 Creates a security group that opens the ports to the world. If you need to restrict these ports to a certain IP address use the `holy server port` command.
 
 ### --actions
-Creates an IAM role (and instance profile) for the server to take actions on other AWS services. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would work on any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
+Creates an IAM role (and instance profile) to allow the server to take [actions](https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html) on other AWS services. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would allow you to write files to any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
