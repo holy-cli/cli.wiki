@@ -36,3 +36,12 @@ holy server create my_server
   -v, --verbose        Show verbose output
   --help               Show this message and exit.
 ```
+
+### --os and --architecture
+Using these values, Holy will find the latest Amazon machine image (AMI) for you. Currently supports Amazon Linux, Ubuntu and Red Hat.
+
+### --image-id
+To use a specific Amazon machine image (AMI) pass the ID here instead of using `--os` and `--architecture`. You can choose your own image or one from the [Marketplace](https://aws.amazon.com/marketplace/b/c3bc6a75-0c3a-46ce-8fdd-498b6fd88577?ref_=hmpg_categories_c3bc6a75-0c3a-46ce-8fdd-498b6fd88577&category=c3bc6a75-0c3a-46ce-8fdd-498b6fd88577).
+
+## --type
+A valid [instance type](https://aws.amazon.com/ec2/instance-types/) to control how much CPU and memory are allocated to your server.
