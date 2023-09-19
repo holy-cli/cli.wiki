@@ -22,3 +22,6 @@ If you want to restrict port 22 access to only your IP address run:
 holy server port [name] --action=close --port=22
 holy server port [name] --action=open --port=22 --ip=1.2.3.4
 ```
+
+## Note
+If you stop and start your server you will receive a new IP address, which will have to be updated manually if you have saved it in `~/.ssh/config` file as above.
