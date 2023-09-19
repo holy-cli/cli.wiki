@@ -11,5 +11,4 @@ Then you can run `ssh [name]` later.
 ## SSH from VS Code
 Follow the SSH config step above.
 
-From VS Code ensure the [remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) extension is installed. Open the command palette and search for 'Remote-SSH: Connect to Host...' if you have followed the steps above you should see your server.
-
+From VS Code ensure the [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) extension is installed. Open the command palette and search for `Remote-SSH: Connect to Host...` if you have followed the steps above you should see your server in the list.
