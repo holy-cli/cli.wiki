@@ -23,7 +23,7 @@ Then set your `PATH` environment variable before running the `holy` command:
 export PATH="~/.local/bin:$PATH"
 ```
 
-You should also save this in your dotfiles shell script (e.g. `~/.bash_profile` or `~/.bash_login`) for next time:
+You should add this to your dotfiles shell script (e.g. `~/.bash_profile` or `~/.bash_login`) so that you do not need to run this next time:
 
 ```
 echo 'export PATH="~/.local/bin:$PATH"' >> ~/.bash_profile
