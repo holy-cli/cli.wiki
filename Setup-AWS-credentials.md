@@ -5,6 +5,8 @@ Ensure the IAM user for those credentials has the `AdministratorAccess` permissi
 
 [Watch our AWS setup guide →](https://youtu.be/5fGvWRDhGTM)
 
+Under the hood Holy is using the boto3 Python package, see more credential options in their [docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html).
+
 ## Using profiles
 You can specify a profile to use when running Holy commands:
 
