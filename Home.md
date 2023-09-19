@@ -1,6 +1,7 @@
 Welcome to the Holy wiki!
 
 ## Pages
+* [Installation](https://github.com/holy-cli/cli/wiki/Installation)
 * [Setup AWS credentials](https://github.com/holy-cli/cli/wiki/Setup-AWS-credentials)
 
 ## Support
