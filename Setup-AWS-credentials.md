@@ -21,4 +21,6 @@ aws_secret_access_key = xxx
 region = us-east-1
 ```
 
-Now run `holy server create --profile=foo`
+Now run `holy server create --profile=foo`.
+
+You can also set an environment variable `export AWS_PROFILE=foo` and then you do not need to pass the `--profile` option.
