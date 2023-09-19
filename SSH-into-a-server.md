@@ -24,4 +24,4 @@ holy server port [name] --action=open --port=22 --ip=1.2.3.4
 ```
 
 ## Note
-If you stop and start your server you will receive a new IP address, which will have to be updated manually if you have saved it in `~/.ssh/config` file as above.
+If you stop and start your server you will receive a new IP address, which will have to be updated manually if you have saved it in your SSH config file as above.
