@@ -1,3 +1,8 @@
 Welcome to the Holy wiki!
 
-For more info about the inner workings and advanced setup please see the list of pages.
+# Pages
+* [Setup AWS credentials](https://github.com/holy-cli/cli/wiki/Setup-AWS-credentials)
+
+# Support
+* Create a [new discussion](https://github.com/holy-cli/cli/discussions) for any questions
+* Create an [issue](https://github.com/holy-cli/cli/issues) for bug reports and feature requests
