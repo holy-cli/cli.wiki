@@ -43,5 +43,8 @@ Using these values, Holy will find the latest Amazon machine image (AMI) for you
 ### --image-id
 To use a specific Amazon machine image (AMI) pass the ID here instead of using `--os` and `--architecture`. You can choose your own image or one from the [Marketplace](https://aws.amazon.com/marketplace/b/c3bc6a75-0c3a-46ce-8fdd-498b6fd88577?ref_=hmpg_categories_c3bc6a75-0c3a-46ce-8fdd-498b6fd88577&category=c3bc6a75-0c3a-46ce-8fdd-498b6fd88577).
 
-## --type
+### --type
 A valid [instance type](https://aws.amazon.com/ec2/instance-types/) to control how much CPU and memory are allocated to your server.
+
+### --disk-size
+Creates a volume that will be terminated if you delete the server. Make sure to create a snapsnot (backup) if required.
