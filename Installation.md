@@ -20,13 +20,13 @@ WARNING: The script holy is installed in '/home/yourusername/.local/bin' which i
 Then set your `PATH` environment variable before running the `holy` command:
 
 ```
-export PATH="~/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 ```
 
 You should add this to your dotfiles shell script (e.g. `~/.bash_profile` or `~/.bashrc`) so that you do not need to run this each time:
 
 ```
-echo 'export PATH="~/.local/bin:$PATH"' >> ~/.bash_profile
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bash_profile
 ```
 
 Alternatively you can run the pip install command with `sudo`.
