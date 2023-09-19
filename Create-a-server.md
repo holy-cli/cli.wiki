@@ -47,7 +47,10 @@ To use a specific Amazon machine image (AMI) pass the ID here instead of using `
 A valid [instance type](https://aws.amazon.com/ec2/instance-types/) to control how much CPU and memory are allocated to your server.
 
 ### --disk-size
-Creates a volume with a certain amount of disk space for the server to use. Note: the volume and data will be deleted if you delete the server so make sure to create a snapsnot (backup) if required.
+Creates a volume with the disk space for the server to use. The volume and data will be deleted if you delete the server so make sure to create a snapsnot (backup) if required.
 
 ### --ports
-The ports to open to the world. If you need to restrict these ports to a certain IP address use the `holy server port` command`.
+Creates a security group that opens the ports to the world. If you need to restrict these ports to a certain IP address use the `holy server port` command.
+
+### --actions
+Creates an IAM role (and instance profile) for the server to take actions on other AWS services. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would work on any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
