@@ -47,10 +47,21 @@ To use a specific Amazon machine image (AMI) pass the ID here instead of using `
 A valid [instance type](https://aws.amazon.com/ec2/instance-types/) to control how much CPU and memory are allocated to your server.
 
 ### --disk-size
-Creates a volume with the disk space for the server to use. The volume and data will be deleted if you delete the server so make sure to create a snapsnot (backup) if required.
+Creates a volume with the specified size (in GB) for the server to use. The volume and data will be deleted if you delete the server so make sure to create a snapsnot (backup) if required.
 
 ### --ports
 Creates a security group that opens the ports to the world. If you need to restrict these ports to a certain IP address use the `holy server port` command.
 
 ### --actions
-Creates an IAM role (and instance profile) to allow the server to take [actions](https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html) on other AWS services. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would allow you to write files to any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
+Creates an IAM role (and instance profile) to allow the server to take [actions](https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html) on other AWS services, through the AWS CLI or SDK. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would allow the server to write files to any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
+
+### --script
+A script to run on creation, useful for automating tasks like installing software on the server. Scripts run as root so you do not need to put `sudo` into the commands. Example:
+
+`install.sh`
+```bash
+apt update
+apt install -y nodejs npm
+```
+
+Now run `holy server create --os=ubuntu:22 --script=install.sh`
