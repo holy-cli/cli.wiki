@@ -3,7 +3,7 @@ The `holy server create` command has many options that give it a great deal of f
 
 If no argument is provided, Holy will choose a random name for your server (like `cool_wozniak`).
 
-```
+```bash
 # Random name
 holy server create
 
@@ -53,7 +53,18 @@ Creates a volume with the specified size (in GB) for the server to use. The volu
 Creates a security group that opens the ports to the world. If you need to restrict these ports to a certain IP address use the `holy server port` command.
 
 ### --actions
-Creates an IAM role (and instance profile) to allow the server to take [actions](https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html) on other AWS services, through the AWS CLI or SDK. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would allow the server to write files to any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead.
+Creates an IAM role (and instance profile) to allow the server to take [actions](https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html) on other AWS services, through the AWS CLI or SDK. Actions are valid for ANY resource. For example if you specified `s3:PutObject` this would allow the server to write files to any S3 bucket inside your account. To be more restrictive create a custom IAM role and instance profile and pass this to the `--iam-profile` option instead. Example:
+
+```bash
+holy server create my_server --actions="s3:ListAllMyBuckets"
+holy server ssh my_server
+aws s3 ls
+
+# 2023-02-23 16:26:42 my-bucket-2
+# 2022-06-25 04:59:50 my-bucket-1
+```
+
+In the example above you could also use any AWS SDK to list the buckets ([see Node.js example](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/s3-example-creating-buckets.html#s3-example-creating-buckets-list-buckets)).
 
 ### --script
 A script to run on creation, useful for automating tasks like installing software on the server. Scripts run as root so you do not need to put `sudo` into the commands. Example:
