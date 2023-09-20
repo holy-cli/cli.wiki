@@ -5,10 +5,10 @@ If you specify an image ID when you create a server the SSH command will assume 
 
 If you want to find the SSH key just run `holy server info [name]`.
 
-## SSH Config
+## SSH config
 You can run `holy server ssh [name] --save` to save the SSH details into `~/.ssh/config`.
 
-Then you can run `ssh [name]` later.
+Then you can run `ssh [name]` later or use with VS code below.
 
 ## SSH from VS Code
 Follow the SSH config step above.
