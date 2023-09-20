@@ -81,7 +81,7 @@ Now run `holy server create --os=ubuntu:22 --script=install.sh`
 If you want to create your own IAM role for the server specify the profile name or ARN (if creating from the AWS console the profile name is the same as the role name).
 
 ### --subnet-id
-If not specified, Holy will create it's own VPC with a single subnet. Pass an ID here to use your own subnet/VPC.
+If not specified, Holy will create it's own VPC with a single subnet. Pass an ID here to use your own subnet/VPC (must be capable of assigning public IP's and DNS hostnames).
 
 ### --region
 The AWS region to use, takes precedence over environment variable and AWS configuration file values.
