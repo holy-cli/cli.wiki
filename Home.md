@@ -6,6 +6,7 @@ Welcome to the Holy wiki!
 * [Create a server](https://github.com/holy-cli/cli/wiki/Create-a-server)
 * [SSH into a server](https://github.com/holy-cli/cli/wiki/SSH-into-a-server)
 * [Change server ports](https://github.com/holy-cli/cli/wiki/Change-server-ports)
+* [Running on Windows](https://github.com/holy-cli/cli/wiki/Running-on-Windows)
 
 ## Support
 * Create a [new discussion](https://github.com/holy-cli/cli/discussions) for any questions
