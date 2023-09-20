@@ -14,19 +14,14 @@ pip install holy-cli
 If you see this warning:
 
 ```
-WARNING: The script holy is installed in '/home/yourusername/.local/bin' which is not on PATH.
+WARNING: The script holy is installed in '/xxx/xxx/bin' which is not on PATH.
 ```
 
-Then set your `PATH` environment variable before running the `holy` command:
+Then set your `PATH` environment variable to include this directory before running the `holy` command. Example:
 
 ```
-export PATH="$HOME/.local/bin:$PATH"
-```
-
-You should also add this to your dotfiles shell script (e.g. `~/.bash_profile` or `~/.bashrc`) so that you do not need to run this each time:
-
-```
-echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bash_profile
+echo "export PATH=\"`python3 -m site --user-base`/bin:\$PATH\"" >> ~/.bashrc
+source ~/.bashrc
 ```
 
 Alternatively you can run the pip install command with `sudo`.
