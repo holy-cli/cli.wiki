@@ -78,7 +78,7 @@ apt install -y nodejs npm
 Now run `holy server create --os=ubuntu:22 --script=install.sh`
 
 ### --iam-profile
-If you want to create your own IAM role for the server specify the profile name or ARN (if creating from the AWS console the profile name is the same as the role name).
+If you want to use your own IAM role for the server, specify the profile name or ARN (if creating role from the AWS console the profile name is the same as the role name).
 
 ### --subnet-id
 If not specified, Holy will create it's own VPC with a single subnet. Pass an ID here to use your own subnet/VPC (must be capable of assigning public IP's and DNS hostnames).
