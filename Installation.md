@@ -17,8 +17,9 @@ If you see this warning:
 WARNING: The script holy is installed in '/xxx/xxx/bin' which is not on PATH.
 ```
 
-Then set your `PATH` environment variable to include this directory before running the `holy` command. Example:
+Then set your `PATH` environment variable to include this directory before running the `holy` command.
 
+Quick fix:
 ```
 echo "export PATH=\"`python3 -m site --user-base`/bin:\$PATH\"" >> ~/.bashrc
 source ~/.bashrc
