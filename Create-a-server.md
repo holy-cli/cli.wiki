@@ -76,3 +76,6 @@ apt install -y nodejs npm
 ```
 
 Now run `holy server create --os=ubuntu:22 --script=install.sh`
+
+### --iam-profile
+If you want to create your own IAM role for the server specify the profile name or ARN (if creating from the AWS console the profile name is the same as the role name).
