@@ -1,7 +1,7 @@
 ## Ports
 To control inbound traffic you can use the `holy server port` command. Examples:
 
-```
+```bash
 # Open port 80 to the world:
 
 holy server port [name] --action=open --port=80
