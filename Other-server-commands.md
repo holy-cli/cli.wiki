@@ -16,5 +16,7 @@ holy server list --running
 ## Delete a server
 `holy server delete [name]`
 
+The volume and data will be deleted if you delete the server so make sure to create a snapsnot (backup) if required.
+
 ## View info about a server
 `holy server info [name]`
