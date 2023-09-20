@@ -60,8 +60,8 @@ holy server create my_server --actions="s3:ListAllMyBuckets"
 holy server ssh my_server
 aws s3 ls
 
-# 2023-02-23 16:26:42 my-bucket-2
-# 2022-06-25 04:59:50 my-bucket-1
+# 2023-11-23 16:26:42 my-bucket-2
+# 2023-06-25 04:59:50 my-bucket-1
 ```
 
 In the example above you could also use any AWS SDK to list the buckets ([see Node.js example](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/s3-example-creating-buckets.html#s3-example-creating-buckets-list-buckets)).
