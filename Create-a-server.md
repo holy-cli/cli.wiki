@@ -82,3 +82,9 @@ If you want to create your own IAM role for the server specify the profile name 
 
 ### --subnet-id
 If not specified, Holy will create it's own VPC with a single subnet. Pass an ID here to use your own subnet/VPC.
+
+### --region
+The AWS region to use, takes precedence over environment variable and AWS configuration file values.
+
+### --profile
+The AWS profile to use as specified in `~/.aws/credentials`
