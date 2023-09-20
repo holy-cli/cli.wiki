@@ -20,7 +20,7 @@ Ensure you have port 22 open on your server to allow SSH connections. By default
 
 If you want to restrict port 22 access to only your IP address run:
 
-```
+```bash
 holy server port [name] --action=close --port=22
 holy server port [name] --action=open --port=22 --ip=1.2.3.4
 ```
