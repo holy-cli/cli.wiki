@@ -1,7 +1,7 @@
 ## SSH
 You can run `holy server ssh [name]` to SSH into a server.
 
-If you specify an image ID when you create a server the SSH command will assume the username is `ec2-user`. If this is incorrect you can include the --username option to set it.
+If you specify an image ID when you create a server the SSH command will assume the username is `ec2-user`. If this is incorrect you can include the `--username` option to set it.
 
 If you want to find the SSH key just run `holy server info [name]`.
 
