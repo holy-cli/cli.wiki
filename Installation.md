@@ -9,6 +9,9 @@ Pip is a package manager for Python. If the `pip` command is not found try `pip3
 ## Install Holy
 ```bash
 pip install holy-cli
+
+# or:
+python -m pip install holy-cli
 ```
 
 If you see this warning:
